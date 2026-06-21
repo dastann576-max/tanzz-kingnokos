@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TANZZ KINGNOKOS</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    background:#151515;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#ff2d2d;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff2d2d;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#ff2d2d;
+    margin-bottom:10px;
+}
+
+.hero p{
+    max-width:700px;
+    color:#ccc;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 28px;
+    background:#ff2d2d;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:35px;
+    color:#ff2d2d;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(255,45,45,.4);
+}
+
+.price{
+    font-size:30px;
+    color:#ff2d2d;
+    margin:10px 0;
+}
+
+.testimonial{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:15px;
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+    background:#1f1f1f;
+    color:white;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#ff2d2d;
+    color:white;
+    cursor:pointer;
+}
+
+footer{
+    background:#151515;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+.counter{
+    font-size:40px;
+    color:#ff2d2d;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">TANZZ KINGNOKOS</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#layanan">Layanan</a>
+<a href="#harga">Harga</a>
+<a href="#testimoni">Testimoni</a>
+<a href="#kontak">Kontak</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>TANZZ KINGNOKOS</h1>
+<p>Layanan digital profesional dengan proses cepat, pelayanan ramah, dan dukungan pelanggan yang responsif.</p>
+<a href="#kontak" class="btn">Pesan Sekarang</a>
+</section>
+
+<section id="layanan">
+<h2 class="title">Layanan Kami</h2>
+<div class="cards">
+
+<div class="card">
+<h3>Nomor Virtual</h3>
+<p>Layanan nomor virtual dengan proses cepat dan mudah.</p>
+</div>
+
+<div class="card">
+<h3>Aktivasi Akun</h3>
+<p>Membantu proses aktivasi berbagai kebutuhan digital.</p>
+</div>
+
+<div class="card">
+<h3>Support Pelanggan</h3>
+<p>Dukungan dan bantuan selama proses layanan.</p>
+</div>
+
+</div>
+</section>
+
+<section id="harga">
+<h2 class="title">Paket Harga</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>BASIC</h3>
+<div class="price">Rp10K</div>
+<p>Support standar</p>
+<p>Proses cepat</p>
+</div>
+
+<div class="card">
+<h3>PREMIUM</h3>
+<div class="price">Rp25K</div>
+<p>Prioritas layanan</p>
+<p>Support lebih cepat</p>
+</div>
+
+<div class="card">
+<h3>VIP</h3>
+<div class="price">Rp50K</div>
+<p>Prioritas tertinggi</p>
+<p>Respon tercepat</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="title">Statistik</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="counter" data-target="1000">0</div>
+<p>Pelanggan</p>
+</div>
+
+<div class="card">
+<div class="counter" data-target="5000">0</div>
+<p>Pesanan</p>
+</div>
+
+<div class="card">
+<div class="counter" data-target="99">0</div>
+<p>% Kepuasan</p>
+</div>
+
+</div>
+</section>
+
+<section id="testimoni">
+<h2 class="title">Testimoni</h2>
+
+<div class="cards">
+
+<div class="testimonial">
+⭐⭐⭐⭐⭐<br>
+Pelayanan cepat dan ramah.
+</div>
+
+<div class="testimonial">
+⭐⭐⭐⭐⭐<br>
+Proses mudah dan terpercaya.
+</div>
+
+<div class="testimonial">
+⭐⭐⭐⭐⭐<br>
+Sangat membantu dan responsif.
+</div>
+
+</div>
+</section>
+
+<section id="kontak">
+<h2 class="title">Form Pemesanan</h2>
+
+<form id="orderForm">
+
+<input type="text" placeholder="Nama Lengkap" required>
+
+<input type="text" placeholder="WhatsApp / Telegram" required>
+
+<select required>
+<option>Pilih Layanan</option>
+<option>Nomor Virtual</option>
+<option>Aktivasi Akun</option>
+<option>Support</option>
+</select>
+
+<textarea rows="5" placeholder="Catatan Tambahan"></textarea>
+
+<button type="submit">Kirim Pesanan</button>
+
+</form>
+</section>
+
+<footer>
+© 2026 TANZZ KINGNOKOS. All Rights Reserved.
+</footer>
+
+<script>
+document.getElementById('orderForm')
+.addEventListener('submit',function(e){
+e.preventDefault();
+
+alert('Pesanan berhasil dikirim!');
+
+window.open(
+'https://wa.me/6281234567890',
+'_blank'
+);
+});
+
+const counters=document.querySelectorAll('.counter');
+
+counters.forEach(counter=>{
+
+const update=()=>{
+const target=+counter.getAttribute('data-target');
+const count=+counter.innerText;
+
+const increment=target/100;
+
+if(count<target){
+counter.innerText=Math.ceil(count+increment);
+setTimeout(update,20);
+}else{
+counter.innerText=target;
+}
+};
+
+update();
+});
+</script>
+
+</body>
+</html>
